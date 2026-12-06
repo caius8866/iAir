@@ -1,0 +1,5 @@
+# 项目格式化规则：ESP-IDF 风格
+BasedOnStyle: LLVM
+IndentWidth: 4          # 4 空格缩进
+UseTab: Never           # 禁止 Tab
+ColumnLimit: 120        # 行宽上限
